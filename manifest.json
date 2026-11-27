@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-11-27T20:34:31+05:30",
+  "previewStatus": "ready",
+  "pages": [
+    {
+      "slug": "workshop-hub",
+      "title": "Workshop Hub",
+      "route": "/",
+      "status": "ready"
+    }
+  ]
+}
